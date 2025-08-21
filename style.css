@@ -1,6 +1,7 @@
 body{
     padding: 0;
-    margin:0
+    margin:0;
+    font-family: cursive;
 }
 .container{
     
@@ -86,7 +87,7 @@ h1 ,h3{
     width: 27%;
     height: 100%;
     background-color: rgb(56, 93, 93);
-    background-image: url(./images/pexels-cottonbro-10033992.jpg);
+    background-image: url(./images/pexels-janetrangdoan-1092730.jpg);
     background-size: cover;
     margin-left: 15px;
 }
@@ -112,6 +113,7 @@ button{
     margin-left: 25px;
     padding-top: 20px;
     padding-bottom: 20px;
+    margin-right: 10px;
 }
 .photos{
     display: flex;
@@ -119,10 +121,13 @@ button{
 }
 img{
     background-color: black;
-    width: 180px;
+    width: 18git 0px;
     height: 180px;
     background-size: cover;
 
+}
+img:hover{
+    opacity: 0.6;
 }
 h3{
     margin-bottom: 15px;
